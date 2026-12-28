@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <defs>
+    <linearGradient id="parede" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8b685"/>
+      <stop offset="0.55" stop-color="#b28b5c"/>
+      <stop offset="1" stop-color="#87633f"/>
+    </linearGradient>
+    <linearGradient id="telhado" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#746d45"/>
+      <stop offset="0.5" stop-color="#4d4830"/>
+      <stop offset="1" stop-color="#302c1d"/>
+    </linearGradient>
+    <linearGradient id="porta" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7b5230"/>
+      <stop offset="0.5" stop-color="#5b3a20"/>
+      <stop offset="1" stop-color="#432a16"/>
+    </linearGradient>
+    <radialGradient id="janela" cx="0.5" cy="0.45" r="0.62">
+      <stop offset="0" stop-color="#fff3b4"/>
+      <stop offset="0.55" stop-color="#f2c453"/>
+      <stop offset="1" stop-color="#b4792b"/>
+    </radialGradient>
+    <radialGradient id="luz" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd66b" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ffd66b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- galho retorcido ao lado -->
+  <g fill="none" stroke="#33261a" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M33 143 C31 126 37 116 29 101" stroke-width="3.4"/>
+    <path d="M32 123 C25 117 23 110 21 103 M31 112 C37 106 41 101 43 94 M29 101 C25 95 25 90 27 85" stroke-width="2"/>
+  </g>
+
+  <!-- fumaça da chaminé -->
+  <g fill="none" stroke="#6f6250" stroke-linecap="round" opacity="0.62">
+    <path d="M116 30 q-7 -7 1 -13 q8 -6 1 -13" stroke-width="2.4"/>
+    <path d="M128 26 q-5 -6 2 -11 q6 -5 1 -11" stroke-width="1.8" opacity="0.8"/>
+  </g>
+
+  <!-- chaminé torta -->
+  <path d="M101 52 L108 26 L121 29 L115 58 Z" fill="#8b6744" stroke="#2f2317" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M105 29 L123 32 L122 38 L104 35 Z" fill="#5b4630" stroke="#2f2317" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M107 43 l11 2 M105 49 l11 2" fill="none" stroke="#4a3624" stroke-width="1.4" opacity="0.8"/>
+
+  <!-- corpo torto da casa -->
+  <path d="M49 88 L114 86 L109 143 L55 143 Z" fill="url(#parede)" stroke="#2f2317" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- vigas de madeira -->
+  <g fill="none" stroke="#3b2a1a" stroke-linecap="round" opacity="0.78">
+    <path d="M60 90 L62 142 M78 88 L79 142 M99 88 L97 142 M51 99 L113 97 M53 132 L110 131" stroke-width="2"/>
+    <path d="M62 101 L77 124 M97 99 L81 124" stroke-width="1.7"/>
+  </g>
+
+  <!-- telhado pontudo e curvado (chapéu de bruxa) -->
+  <path d="M20 92 Q42 68 76 18 Q85 7 89 20 Q99 56 144 92 Q128 95 118 88 L48 89 Q34 95 20 92 Z" fill="url(#telhado)" stroke="#221a10" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M46 74 Q62 64 80 66 Q96 72 116 70" fill="none" stroke="#8c8255" stroke-width="2" opacity="0.55" stroke-linecap="round"/>
+  <path d="M40 82 Q58 76 76 80 Q94 85 124 82" fill="none" stroke="#211a10" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+  <path d="M58 58 Q68 52 82 54 M72 40 Q80 36 88 42 M80 28 Q84 24 88 30" fill="none" stroke="#8c8255" stroke-width="1.6" opacity="0.45" stroke-linecap="round"/>
+  <path d="M26 89 L48 86 M118 86 L139 90" fill="none" stroke="#b7a273" stroke-width="1.6" opacity="0.5" stroke-linecap="round"/>
+
+  <!-- janela redonda brilhando -->
+  <circle cx="68" cy="112" r="23" fill="url(#luz)"/>
+  <circle cx="68" cy="112" r="11" fill="url(#janela)" stroke="#2b2015" stroke-width="2.8"/>
+  <path d="M68 101 V123 M57 112 H79 M60.5 105.5 L75.5 118.5 M75.5 105.5 L60.5 118.5" fill="none" stroke="#4a331c" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M54 104 Q68 92 82 104" fill="none" stroke="#2f2317" stroke-width="2.4" stroke-linecap="round"/>
+
+  <!-- porta arqueada -->
+  <path d="M85 143 L85 117 Q85 106 95 106 Q105 106 105 117 L105 143 Z" fill="url(#porta)" stroke="#241a10" stroke-width="2.8" stroke-linejoin="round"/>
+  <path d="M95 107 V143 M89 110 V142 M101 110 V142" fill="none" stroke="#301f11" stroke-width="1.4" opacity="0.7"/>
+  <circle cx="100" cy="125" r="2" fill="#e2b55c" stroke="#3a2815" stroke-width="0.9"/>
+
+  <!-- base, pedras e capim -->
+  <g fill="none" stroke="#2f2317" stroke-linecap="round">
+    <path d="M24 144 Q48 140 66 144 Q86 141 106 144 Q126 140 142 144" stroke-width="2.6"/>
+    <path d="M28 143 l-3 -7 M31 143 l1 -8 M134 143 l3 -7 M138 143 l1 -6 M45 143 l-2 -6 M112 143 l2 -6" stroke-width="1.8"/>
+  </g>
+  <path d="M40 146 q5 -3 10 0 Z M118 146 q5 -3 9 0 Z M70 147 q4 -2 8 0 Z" fill="#5b4a33" stroke="#2f2317" stroke-width="1" opacity="0.85"/>
+</svg>

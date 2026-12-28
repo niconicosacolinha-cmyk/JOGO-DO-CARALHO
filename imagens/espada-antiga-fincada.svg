@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 240" width="160" height="240" role="img" aria-label="Espada antiga fincada no chão">
+  <defs>
+    <linearGradient id="laminaFincada" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4f3e2a"/>
+      <stop offset="0.16" stop-color="#8d7651"/>
+      <stop offset="0.38" stop-color="#ddcba3"/>
+      <stop offset="0.55" stop-color="#b79e73"/>
+      <stop offset="0.78" stop-color="#88704c"/>
+      <stop offset="1" stop-color="#4b3a26"/>
+    </linearGradient>
+    <linearGradient id="guardaFincada" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e3cfa6"/>
+      <stop offset="0.42" stop-color="#a68b5d"/>
+      <stop offset="0.78" stop-color="#6c5435"/>
+      <stop offset="1" stop-color="#3f2f1c"/>
+    </linearGradient>
+    <linearGradient id="caboFincada" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3a2514"/>
+      <stop offset="0.35" stop-color="#77512e"/>
+      <stop offset="0.62" stop-color="#5a3a20"/>
+      <stop offset="1" stop-color="#2e1d10"/>
+    </linearGradient>
+    <linearGradient id="ouroFincada" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbe8a8"/>
+      <stop offset="0.5" stop-color="#d29c42"/>
+      <stop offset="1" stop-color="#7e5620"/>
+    </linearGradient>
+    <linearGradient id="terraFincada" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#735836"/>
+      <stop offset="0.45" stop-color="#4b3721"/>
+      <stop offset="1" stop-color="#20160d"/>
+    </linearGradient>
+
+    <!-- escrita ilegível gravada no ferro (riscos e garatujas, sem letras legíveis) -->
+    <g id="inscricoes-fincada" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M74 106 l1.3 -2.2 l1 2.4 l1.4 -1.8 M79.2 104.2 l1.8 0.3 l-0.7 2 l1.8 -0.2 M83.2 106.5 q0.7 -2.5 1.6 -0.8 q0.5 1.7 1.3 0.2"/>
+      <path d="M74.2 112.5 q0.8 -2.2 1.8 -0.6 q0.4 1.8 1.2 0.3 M78.6 110.2 l0.4 2.4 m-1 -1.3 l2.1 0.2 M82.4 112.6 l1.3 -2.3 l0.9 2.3 l1.5 -1.7"/>
+      <path d="M74 119.2 l1.5 -2 l0.8 2.2 M77.6 117.3 l1.9 0.2 l-0.6 2 M80.4 119.4 l1.5 -2.2 l0.8 2.1 M84 117.4 l1.6 0.2 l-0.5 2 l1.3 0.4"/>
+      <path d="M74.3 126.6 q1 -2.4 1.7 -0.6 q0.3 1.7 1.1 0.2 M78.2 124.2 l1.7 0.2 l-0.8 2.1 l1.8 -0.3 M82.8 126.4 l1.2 -2.1 l0.8 2.3 l1.2 -1.6"/>
+      <path d="M74 133.3 l1.4 -2 l0.9 2.2 l1.4 -1.8 M79.4 131.4 l0.4 2.2 m-1 -1.2 l1.9 0.2 M83 133.5 q0.7 -2.3 1.6 -0.7 q0.5 1.7 1.4 0.2"/>
+      <path d="M74.2 140.2 l1.3 -2.2 l1 2.4 l1.3 -1.9 M79 138.3 l1.8 0.2 l-0.7 2.1 l1.8 -0.2 M83.4 140.4 l1.2 -2.1 l0.9 2.2 l1.3 -1.6"/>
+      <path d="M74 147.5 q0.9 -2.5 1.8 -0.7 q0.4 1.8 1.2 0.2 M78.8 145.2 l0.4 2.3 m-1 -1.3 l2 0.2 M82.6 147.4 l1.4 -2.2 l0.8 2.3 l1.5 -1.8"/>
+      <path d="M74.3 154.3 l1.4 -2 l0.9 2.2 M77.8 152.4 l1.8 0.2 l-0.6 2 l1.7 -0.2 M82.2 154.6 q0.8 -2.4 1.6 -0.7 q0.5 1.8 1.3 0.2"/>
+      <path d="M74.6 161.4 l1.3 -2.1 l0.9 2.2 l1.3 -1.7 M79.4 159.3 l1.8 0.2 l-0.7 2 M83 161.2 l1.3 -2.1 l0.8 2.2 l1.2 -1.5"/>
+      <path d="M75.4 167.6 l1.2 -1.9 l0.8 2 M79 165.8 l1.7 0.2 l-0.6 1.9 M82.4 167.5 l1.2 -1.9 l0.8 2 l1.2 -1.4"/>
+      <path d="M76.2 173.2 l1.1 -1.7 l0.7 1.8 M79.2 171.8 l1.5 0.2 l-0.5 1.6 M82 173 l1 -1.6 l0.7 1.7 l1 -1.2"/>
+    </g>
+  </defs>
+
+  <!-- sombra no chão -->
+  <ellipse cx="80" cy="221" rx="66" ry="12" fill="#0d0906" opacity="0.5"/>
+
+  <!-- espada fincada: lâmina, guarda, cabo e pomo com o triângulo -->
+  <g transform="rotate(-8 80 150)">
+    <!-- lâmina de ferro velho, com lascas nas bordas -->
+    <path d="M69 90 L91 90 L90.5 116 L88.8 117.5 L90.5 121 L89.6 150 L87.8 151.5 L89.4 156 L86 186 L80 214 L74 186 L70.6 156 L72.2 151.5 L70.4 150 L69.5 121 L71.2 117.5 L69.5 116 Z" fill="url(#laminaFincada)" stroke="#241810" stroke-width="2.1" stroke-linejoin="round"/>
+    <!-- canal central (fuler) -->
+    <path d="M76.2 95 L83.8 95 L83 170 L80 197 L77 170 Z" fill="#6c573a" opacity="0.5"/>
+    <!-- fios e reflexos -->
+    <path d="M73.6 94 L73.4 176" fill="none" stroke="#f3e5c2" stroke-width="1" stroke-linecap="round" opacity="0.45"/>
+    <path d="M86.4 94 L86.2 176" fill="none" stroke="#2f2215" stroke-width="1.1" stroke-linecap="round" opacity="0.5"/>
+    <path d="M77 96 L77.6 170" fill="none" stroke="#f0e0bb" stroke-width="0.9" stroke-linecap="round" opacity="0.5"/>
+    <path d="M83 97 L82.8 170" fill="none" stroke="#2f2215" stroke-width="0.9" stroke-linecap="round" opacity="0.45"/>
+    <!-- inscrições ilegíveis gravadas no ferro -->
+    <use href="#inscricoes-fincada" transform="translate(0.45 0.55)" stroke="#f3e5c2" stroke-width="0.9" opacity="0.3"/>
+    <use href="#inscricoes-fincada" stroke="#1f140c" stroke-width="1.15" opacity="0.92"/>
+    <!-- ferrugem e marcas antigas -->
+    <g fill="#8c4c27" opacity="0.78">
+      <path d="M70.2 123 q2.8 1.4 1.4 5.2 q-1.2 3.2 -0.4 6.6 q2.8 -1.8 3.2 -6.6 q0.4 -3.8 -4.2 -5.2Z"/>
+      <path d="M89.3 137 q-2.4 2.4 -1 5.8 q1.2 2.6 0.4 5.6 q-2.6 -2.2 -2.6 -6 q0 -3.4 3.2 -5.4Z"/>
+      <path d="M85.6 171 q2.4 3 1.6 6.4 q-2.6 -0.8 -3.2 -3.4 q-0.4 -2 1.6 -3Z"/>
+    </g>
+    <g fill="#5a341b" opacity="0.8">
+      <circle cx="72.1" cy="108" r="0.9"/>
+      <circle cx="88.4" cy="111" r="1"/>
+      <circle cx="72.6" cy="142" r="0.8"/>
+      <circle cx="87.2" cy="162" r="1"/>
+      <circle cx="75.4" cy="180" r="0.9"/>
+      <circle cx="84.2" cy="149" r="0.7"/>
+      <circle cx="83.6" cy="181" r="0.8"/>
+    </g>
+
+    <!-- cabo de couro envelhecido -->
+    <path d="M72.6 46 Q80 42.5 87.4 46 L88 84 Q80 88 72 84 Z" fill="url(#caboFincada)" stroke="#21160e" stroke-width="2.1" stroke-linejoin="round"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M72.5 53.5 Q80 57.5 87.6 54 M72.3 60 Q80 64 87.7 60.5 M72.2 66.5 Q80 70.5 87.8 67 M72.1 73 Q80 77 87.9 73.5 M72 79.5 Q80 83 88 79.8" stroke="#24170d" stroke-width="1.8" opacity="0.85"/>
+      <path d="M72.6 51.8 Q80 55.8 87.5 52.3 M72.5 58.3 Q80 62.3 87.6 58.8 M72.4 64.8 Q80 68.8 87.7 65.3 M72.3 71.3 Q80 75.3 87.8 71.8 M72.2 77.8 Q80 81.8 87.9 78.2" stroke="#9a7044" stroke-width="0.8" opacity="0.5"/>
+    </g>
+
+    <!-- virola metálica junto à guarda -->
+    <path d="M71.4 80.5 Q80 84.5 88.2 80.5 L88.6 88 Q80 91.5 71 88 Z" fill="url(#guardaFincada)" stroke="#21160e" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M72.6 83.4 Q80 86.8 87.4 83.4" fill="none" stroke="#f3e5c2" stroke-width="0.9" opacity="0.5" stroke-linecap="round"/>
+
+    <!-- guarda curvada e gasta -->
+    <path d="M42 91 Q41 83 51 83 L68 86.5 Q74 81 80 81 Q86 81 92 86.5 L109 83 Q119 83 118 91 Q117 99 108 97.5 L92 93.5 L86 98 L74 98 L68 93.5 L52 97.5 Q43 99 42 91 Z" fill="url(#guardaFincada)" stroke="#21160e" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M48 87.2 L66 90 M94 90 L111 87" fill="none" stroke="#f3e3bc" stroke-width="1.2" stroke-linecap="round" opacity="0.5"/>
+    <circle cx="57" cy="91" r="1.7" fill="#ecd9b0" stroke="#2a1e12" stroke-width="0.7"/>
+    <circle cx="103" cy="91" r="1.7" fill="#ecd9b0" stroke="#2a1e12" stroke-width="0.7"/>
+    <circle cx="80" cy="89.5" r="4.2" fill="#2b2015" stroke="#c9a86a" stroke-width="1.2"/>
+    <circle cx="80" cy="89.5" r="1.3" fill="#e2c27a"/>
+
+    <!-- pomo com o símbolo do triângulo -->
+    <path d="M72.5 43.5 Q80 40.5 87.5 43.5 L87.5 48.5 Q80 51.5 72.5 48.5 Z" fill="url(#guardaFincada)" stroke="#21160e" stroke-width="1.8" stroke-linejoin="round"/>
+    <circle cx="80" cy="32" r="15" fill="url(#guardaFincada)" stroke="#21160e" stroke-width="2.2"/>
+    <circle cx="80" cy="14.5" r="3.8" fill="url(#guardaFincada)" stroke="#21160e" stroke-width="1.8"/>
+    <circle cx="80" cy="32" r="11.4" fill="#2a1e14" stroke="#caa96b" stroke-width="1.3"/>
+    <path d="M80 22.4 L89.2 38 L70.8 38 Z" fill="url(#ouroFincada)" stroke="#ffe9ad" stroke-width="0.9" stroke-linejoin="round"/>
+    <path d="M80 28.1 L84.9 36.2 L75.1 36.2 Z" fill="none" stroke="#4a3115" stroke-width="1" stroke-linejoin="round"/>
+    <circle cx="80" cy="33.6" r="1" fill="#4a3115"/>
+  </g>
+
+  <!-- montinho de terra que cobre a parte fincada da lâmina -->
+  <path d="M16 212 Q26 197 42 196 Q54 184 70 189 Q80 183 93 188 Q110 184 124 196 Q137 199 145 209 Q150 216 141 222 Q132 229 116 230 Q102 237 82 234 Q62 238 44 230 Q28 230 20 222 Q12 218 16 212 Z" fill="url(#terraFincada)" stroke="#1c130b" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M30 208 q10 -8 24 -6 M100 198 q14 1 24 8" fill="none" stroke="#b39463" stroke-width="1.8" stroke-linecap="round" opacity="0.4"/>
+  <path d="M44 214 l7 5 l-3 6 M118 208 l-6 6 l4 5 M62 204 l4 4 l-3 4 M104 222 l5 3" fill="none" stroke="#1c130b" stroke-width="1.2" stroke-linecap="round" opacity="0.7"/>
+  <!-- fenda onde a espada entra na terra -->
+  <ellipse cx="85" cy="190.5" rx="13" ry="4.6" fill="#120c07" opacity="0.92"/>
+  <path d="M70 191 q5 -5 11 -2 q4 3 0 6 q-6 2 -11 -4Z" fill="#6f5534" stroke="#1c130b" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M86 191 q7 -4 13 0 q3 4 -2 6 q-7 1 -11 -6Z" fill="#5e472b" stroke="#1c130b" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M85 193 l-10 6 M86 193 l8 6 M86 193 l1 9" fill="none" stroke="#1a120b" stroke-width="1.3" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- pedras e capim -->
+  <path d="M26 217 q3 -8 12 -7 q9 1 10 8 q-2 6 -11 6 q-10 0 -11 -7Z" fill="#8a7048" stroke="#1c130b" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M30 214 q4 -3 8 -2" fill="none" stroke="#c7a877" stroke-width="1.1" stroke-linecap="round" opacity="0.45"/>
+  <path d="M116 216 q4 -9 14 -7 q8 2 6 9 q-3 6 -12 5 q-9 0 -8 -7Z" fill="#77603e" stroke="#1c130b" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M121 212 q4 -2 8 -1" fill="none" stroke="#b99a6c" stroke-width="1.1" stroke-linecap="round" opacity="0.4"/>
+  <g fill="#6a5335" stroke="#1c130b" stroke-width="0.9">
+    <ellipse cx="52" cy="226" rx="4.2" ry="3"/>
+    <ellipse cx="101" cy="227" rx="5" ry="3.2" fill="#7b6240"/>
+    <ellipse cx="70" cy="231" rx="3" ry="2"/>
+    <ellipse cx="136" cy="221" rx="3.2" ry="2.2"/>
+    <ellipse cx="38" cy="225" rx="2.6" ry="1.8"/>
+  </g>
+  <g fill="none" stroke="#3a2b17" stroke-width="1.9" stroke-linecap="round">
+    <path d="M22 209 q-3 -8 -6 -10 M24 208 q0 -9 -1 -13 M26 208 q3 -8 6 -10"/>
+    <path d="M132 204 q3 -7 7 -9 M130 205 q0 -8 -2 -11 M134 205 q5 -5 9 -6"/>
+  </g>
+</svg>

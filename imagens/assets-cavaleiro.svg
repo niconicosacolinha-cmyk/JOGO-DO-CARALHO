@@ -1,0 +1,327 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 528 1261" width="528" height="1261" role="img" aria-labelledby="titulo-cavaleiro descricao-cavaleiro">
+  <title id="titulo-cavaleiro">Cavaleiro</title>
+  <desc id="descricao-cavaleiro">Cavaleiro de armadura medieval de alumínio, com capacete cônico pontudo de visor e fendas de respiração iguais aos da carta Armadura, ombreiras arredondadas, peitoral, manoplas e braçais.</desc>
+  <defs>
+    <linearGradient id="al-claro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.34" stop-color="#dfe7ec"/>
+      <stop offset="0.68" stop-color="#aab6bf"/>
+      <stop offset="1" stop-color="#7a8791"/>
+    </linearGradient>
+    <linearGradient id="al-brilho" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.35" stop-color="#eef3f6"/>
+      <stop offset="0.7" stop-color="#c0cad2"/>
+      <stop offset="1" stop-color="#8d99a3"/>
+    </linearGradient>
+    <linearGradient id="al-medio" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dbe3e8"/>
+      <stop offset="0.4" stop-color="#a5b1ba"/>
+      <stop offset="0.78" stop-color="#6c7882"/>
+      <stop offset="1" stop-color="#4b555e"/>
+    </linearGradient>
+    <linearGradient id="al-escuro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8e9aa4"/>
+      <stop offset="0.45" stop-color="#5d6973"/>
+      <stop offset="1" stop-color="#2f373e"/>
+    </linearGradient>
+    <linearGradient id="al-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e2e9ee"/>
+      <stop offset="0.45" stop-color="#a6b2bb"/>
+      <stop offset="1" stop-color="#5a656f"/>
+    </linearGradient>
+    <linearGradient id="al-h" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8eef2"/>
+      <stop offset="0.35" stop-color="#b9c4cc"/>
+      <stop offset="0.72" stop-color="#7e8a94"/>
+      <stop offset="1" stop-color="#56616b"/>
+    </linearGradient>
+    <linearGradient id="al-visor" x1="0" y1="0" x2="1" y2="0.25">
+      <stop offset="0" stop-color="#5b6670"/>
+      <stop offset="0.38" stop-color="#828e98"/>
+      <stop offset="0.72" stop-color="#b6c1c9"/>
+      <stop offset="1" stop-color="#d9e1e6"/>
+    </linearGradient>
+    <linearGradient id="al-neck" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#161a1e"/>
+      <stop offset="0.5" stop-color="#2f373e"/>
+      <stop offset="1" stop-color="#47515a"/>
+    </linearGradient>
+    <linearGradient id="al-malha" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6a7681"/>
+      <stop offset="0.5" stop-color="#4c5761"/>
+      <stop offset="1" stop-color="#333c44"/>
+    </linearGradient>
+    <linearGradient id="al-sombra" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a444c"/>
+      <stop offset="0.55" stop-color="#2b333a"/>
+      <stop offset="1" stop-color="#222930"/>
+    </linearGradient>
+    <clipPath id="cl-capacete">
+      <path d="M 232 26 C 258 68, 312 150, 352 224 L 368 242 L 358 256 C 361 276, 362 296, 355 312 C 344 321, 320 325, 292 323 C 252 319, 204 306, 172 290 C 156 272, 156 250, 168 230 C 184 170, 206 88, 232 26 Z"/>
+    </clipPath>
+  </defs>
+
+  <g id="cavaleiro" stroke-linejoin="round" stroke-linecap="round">
+
+    <!-- ===================== PERNAS ===================== -->
+    <g id="pernas">
+      <!-- sombra interna entre as pernas / sob o faulda -->
+      <path d="M 222 698 C 246 710, 282 710, 306 698 L 310 878 C 296 896, 276 902, 264 902 C 252 902, 232 896, 218 878 Z" fill="url(#al-sombra)"/>
+
+      <!-- coxas (cuisses) -->
+      <path d="M 192 712 C 186 772, 184 832, 190 884 L 250 890 C 254 834, 256 772, 258 716 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 236 722 C 240 780, 240 836, 238 884 L 250 890 C 254 834, 256 772, 258 716 Z" fill="#13171b" opacity="0.22"/>
+      <path d="M 212 726 C 208 780, 208 832, 212 876" fill="none" stroke="#ffffff" stroke-width="4.5" opacity="0.55"/>
+
+      <path d="M 270 716 C 272 772, 274 834, 278 890 L 338 884 C 344 832, 342 772, 336 712 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 286 720 C 282 776, 282 834, 286 888 L 278 890 C 274 834, 272 772, 270 716 Z" fill="#13171b" opacity="0.28"/>
+      <path d="M 308 726 C 304 780, 304 834, 308 878" fill="none" stroke="#ffffff" stroke-width="4.5" opacity="0.45"/>
+
+      <!-- joelheiras (poleyns) com aba lateral -->
+      <path d="M 88 652 C 72 654, 62 668, 64 686 C 66 698, 74 704, 82 704 Z" fill="none"/>
+      <g id="joelho-esq">
+        <path d="M 184 892 C 168 888, 158 902, 160 922 C 162 938, 172 948, 184 944 C 180 928, 180 910, 184 892 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="5.5"/>
+        <path d="M 182 894 C 186 872, 208 862, 230 872 C 248 882, 252 904, 248 926 C 242 950, 218 962, 196 954 C 180 946, 178 916, 182 894 Z" fill="url(#al-brilho)" stroke="#13171b" stroke-width="6"/>
+        <path d="M 194 888 C 204 878, 222 876, 236 884" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.8"/>
+        <path d="M 190 938 C 206 950, 230 948, 244 934" fill="none" stroke="#13171b" stroke-width="3.5" opacity="0.35"/>
+        <circle cx="215" cy="906" r="3.6" fill="#e9eff3" stroke="#13171b" stroke-width="2.2"/>
+      </g>
+      <g id="joelho-dir">
+        <path d="M 344 892 C 360 888, 370 902, 368 922 C 366 938, 356 948, 344 944 C 348 928, 348 910, 344 892 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="5.5"/>
+        <path d="M 346 894 C 342 872, 320 862, 298 872 C 280 882, 276 904, 280 926 C 286 950, 310 962, 332 954 C 348 946, 350 916, 346 894 Z" fill="url(#al-brilho)" stroke="#13171b" stroke-width="6"/>
+        <path d="M 290 888 C 300 878, 318 876, 332 884" fill="none" stroke="#ffffff" stroke-width="4.5" opacity="0.7"/>
+        <path d="M 286 934 C 302 948, 326 950, 342 938" fill="none" stroke="#13171b" stroke-width="3.5" opacity="0.35"/>
+        <circle cx="311" cy="906" r="3.6" fill="#e9eff3" stroke="#13171b" stroke-width="2.2"/>
+      </g>
+
+      <!-- caneleiras (greaves) -->
+      <path d="M 190 962 C 184 1014, 186 1086, 194 1150 L 240 1152 C 246 1090, 246 1016, 240 966 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 230 970 C 238 1020, 240 1090, 236 1150 L 240 1152 C 246 1090, 246 1016, 240 966 Z" fill="#13171b" opacity="0.25"/>
+      <path d="M 214 974 C 212 1030, 214 1090, 216 1142" fill="none" stroke="#ffffff" stroke-width="4.5" opacity="0.55"/>
+      <path d="M 190 1128 C 206 1138, 226 1140, 242 1132 L 242 1154 C 226 1162, 206 1160, 192 1152 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="5"/>
+
+      <path d="M 288 966 C 282 1016, 282 1090, 288 1152 L 334 1150 C 342 1086, 344 1014, 338 962 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 296 970 C 288 1020, 286 1090, 290 1150 L 288 1152 C 282 1090, 282 1016, 288 966 Z" fill="#13171b" opacity="0.28"/>
+      <path d="M 314 974 C 312 1030, 312 1090, 314 1142" fill="none" stroke="#ffffff" stroke-width="4.5" opacity="0.45"/>
+      <path d="M 336 1132 C 320 1140, 300 1138, 286 1128 L 286 1152 C 302 1160, 322 1162, 338 1154 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="5"/>
+
+      <!-- sapatos de armadura (sabaton) apontando para fora -->
+      <g id="pe-esq">
+        <path d="M 188 1152 C 204 1148, 228 1150, 242 1160 C 248 1178, 240 1200, 220 1218 C 202 1234, 176 1246, 154 1242 C 138 1238, 134 1224, 146 1210 C 162 1194, 178 1180, 188 1152 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+        <path d="M 196 1168 C 208 1180, 216 1194, 214 1214 M 180 1184 C 192 1196, 200 1210, 198 1228 M 164 1200 C 174 1210, 182 1222, 182 1236" fill="none" stroke="#13171b" stroke-width="4" opacity="0.85"/>
+        <path d="M 150 1218 C 158 1210, 168 1208, 178 1214" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.6"/>
+      </g>
+      <g id="pe-dir">
+        <path d="M 340 1152 C 324 1148, 300 1150, 286 1160 C 280 1178, 288 1200, 308 1218 C 326 1234, 352 1246, 374 1242 C 390 1238, 394 1224, 382 1210 C 366 1194, 350 1180, 340 1152 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+        <path d="M 332 1168 C 320 1180, 312 1194, 314 1214 M 348 1184 C 336 1196, 328 1210, 330 1228 M 364 1200 C 354 1210, 346 1222, 346 1236" fill="none" stroke="#13171b" stroke-width="4" opacity="0.85"/>
+        <path d="M 378 1218 C 370 1210, 360 1208, 350 1214" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.45"/>
+      </g>
+    </g>
+
+    <!-- ===================== TRONCO ===================== -->
+    <g id="tronco">
+      <!-- peitoral (breastplate) -->
+      <path d="M 170 420 C 198 400, 232 388, 264 386 C 296 388, 330 400, 358 420 C 364 468, 360 520, 352 566 C 344 612, 332 650, 326 682 L 202 682 C 196 650, 184 612, 176 566 C 168 520, 164 468, 170 420 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="6"/>
+      <!-- painel central iluminado -->
+      <path d="M 222 398 C 250 390, 286 392, 314 406 C 330 452, 332 510, 320 560 C 310 600, 292 632, 276 650 C 258 630, 240 600, 230 560 C 218 514, 214 452, 222 398 Z" fill="url(#al-brilho)" opacity="0.95"/>
+      <!-- laterais em sombra -->
+      <path d="M 173 424 C 190 466, 200 520, 206 566 C 212 610, 214 646, 214 680 L 202 682 C 196 650, 184 612, 176 566 C 168 520, 164 468, 173 424 Z" fill="url(#al-escuro)" opacity="0.9"/>
+      <path d="M 330 408 C 344 446, 348 500, 344 548 C 340 594, 330 636, 318 680 L 326 682 C 332 650, 344 612, 352 566 C 360 520, 364 468, 358 420 Z" fill="url(#al-escuro)" opacity="0.88"/>
+      <!-- quilha central -->
+      <path d="M 272 392 C 268 452, 268 520, 274 590 C 278 618, 280 634, 278 650" fill="none" stroke="#f8fbfc" stroke-width="4" opacity="0.75"/>
+      <path d="M 265 394 C 261 454, 261 522, 267 590" fill="none" stroke="#39434b" stroke-width="3.5" opacity="0.5"/>
+      <!-- vinco em V do peitoral -->
+      <path d="M 222 596 C 244 620, 262 636, 276 650 C 292 634, 312 612, 330 584" fill="none" stroke="#2b333a" stroke-width="4.5" opacity="0.8"/>
+      <!-- brilho superior -->
+      <path d="M 236 410 C 248 406, 260 406, 270 410" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.75"/>
+      <!-- rebites -->
+      <g fill="#e9eff3" stroke="#13171b" stroke-width="2.2">
+        <circle cx="232" cy="606" r="3.6"/>
+        <circle cx="258" cy="630" r="3.6"/>
+        <circle cx="296" cy="626" r="3.6"/>
+        <circle cx="318" cy="598" r="3.6"/>
+      </g>
+
+      <!-- faulda (lâminas da cintura) -->
+      <path d="M 198 654 C 232 666, 296 666, 330 654 L 334 688 C 298 702, 230 702, 194 688 Z" fill="url(#al-h)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 206 667 C 238 677, 290 677, 324 667" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.5"/>
+      <path d="M 194 686 C 230 702, 298 702, 334 686 L 340 722 C 302 740, 226 740, 188 722 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 200 698 C 234 712, 294 712, 330 698" fill="none" stroke="#ffffff" stroke-width="3.5" opacity="0.42"/>
+      <path d="M 196 720 C 230 735, 296 735, 334 720" fill="none" stroke="#13171b" stroke-width="4" opacity="0.3"/>
+
+      <!-- tassets (placas do quadril) -->
+      <path d="M 190 720 C 204 712, 224 714, 236 722 L 230 834 C 216 848, 192 848, 180 836 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 190 748 C 204 756, 218 756, 234 750 M 188 778 C 202 787, 217 787, 232 780 M 185 808 C 199 818, 214 818, 229 811" fill="none" stroke="#13171b" stroke-width="4" opacity="0.8"/>
+      <path d="M 200 730 C 196 762, 194 800, 194 830" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.45"/>
+      <g fill="#e9eff3" stroke="#13171b" stroke-width="2.2">
+        <circle cx="196" cy="748" r="3.2"/>
+        <circle cx="226" cy="748" r="3.2"/>
+        <circle cx="196" cy="808" r="3.2"/>
+        <circle cx="224" cy="809" r="3.2"/>
+      </g>
+
+      <path d="M 338 720 C 324 712, 304 714, 292 722 L 298 834 C 312 848, 336 848, 348 836 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 338 748 C 324 756, 310 756, 294 750 M 340 778 C 326 787, 311 787, 296 780 M 343 808 C 329 818, 314 818, 299 811" fill="none" stroke="#13171b" stroke-width="4" opacity="0.8"/>
+      <path d="M 328 730 C 332 762, 334 800, 334 830" fill="none" stroke="#ffffff" stroke-width="3.5" opacity="0.35"/>
+      <g fill="#e9eff3" stroke="#13171b" stroke-width="2.2">
+        <circle cx="332" cy="748" r="3.2"/>
+        <circle cx="302" cy="748" r="3.2"/>
+        <circle cx="332" cy="808" r="3.2"/>
+        <circle cx="304" cy="809" r="3.2"/>
+      </g>
+    </g>
+
+    <!-- ===================== BRAÇOS ===================== -->
+    <g id="bracos">
+      <!-- braço esquerdo (lado esquerdo da imagem) -->
+      <path d="M 94 490 C 88 536, 88 592, 96 636 L 148 646 C 154 602, 154 540, 148 496 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 104 512 C 100 554, 100 600, 104 632" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.5"/>
+      <path d="M 138 504 C 144 548, 144 600, 140 642 L 148 646 C 154 602, 154 540, 148 496 Z" fill="#13171b" opacity="0.25"/>
+
+      <path d="M 88 652 C 72 654, 62 668, 64 686 C 66 698, 74 704, 82 704 C 80 688, 82 668, 88 652 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="5.5"/>
+      <path d="M 86 652 C 90 632, 114 624, 136 634 C 154 644, 158 672, 148 696 C 136 714, 106 716, 90 700 C 80 688, 80 668, 86 652 Z" fill="url(#al-brilho)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 96 650 C 108 640, 124 640, 138 650" fill="none" stroke="#ffffff" stroke-width="4.5" opacity="0.75"/>
+      <circle cx="120" cy="670" r="3.6" fill="#e9eff3" stroke="#13171b" stroke-width="2.2"/>
+
+      <path d="M 94 702 C 88 746, 90 796, 100 840 L 152 850 C 158 806, 156 752, 144 708 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 106 722 C 102 762, 104 804, 110 834" fill="none" stroke="#ffffff" stroke-width="4.5" opacity="0.55"/>
+      <path d="M 136 720 C 142 760, 142 806, 136 846 L 152 850 C 158 806, 156 752, 144 708 Z" fill="#13171b" opacity="0.25"/>
+      <path d="M 96 826 C 114 838, 134 842, 154 836 L 152 858 C 132 866, 112 862, 98 852 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="5"/>
+
+      <path d="M 148 900 C 160 902, 168 916, 164 932 C 160 946, 148 950, 140 942 C 138 928, 140 912, 148 900 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="5"/>
+      <path d="M 94 852 L 154 858 C 158 876, 156 900, 152 922 C 148 944, 134 962, 112 962 C 90 960, 78 938, 80 910 C 82 888, 86 868, 94 852 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 96 884 C 110 876, 128 878, 142 888" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.65"/>
+      <path d="M 100 912 C 116 920, 132 920, 146 912 M 98 932 C 114 940, 130 940, 144 932" fill="none" stroke="#13171b" stroke-width="3.5" opacity="0.8"/>
+
+      <!-- braço direito (lado direito da imagem) -->
+      <path d="M 434 490 C 440 536, 440 592, 432 636 L 380 646 C 374 602, 374 540, 380 496 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 394 510 C 388 552, 388 598, 392 634" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.4"/>
+      <path d="M 416 500 C 424 544, 426 598, 422 642 L 432 636 C 440 592, 440 536, 434 490 Z" fill="#13171b" opacity="0.3"/>
+
+      <path d="M 440 652 C 456 654, 466 668, 464 686 C 462 698, 454 704, 446 704 C 448 688, 446 668, 440 652 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="5.5"/>
+      <path d="M 442 652 C 438 632, 414 624, 392 634 C 374 644, 370 672, 380 696 C 392 714, 422 716, 438 700 C 448 688, 448 668, 442 652 Z" fill="url(#al-brilho)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 432 650 C 420 640, 404 640, 390 650" fill="none" stroke="#ffffff" stroke-width="4.5" opacity="0.7"/>
+      <circle cx="408" cy="670" r="3.6" fill="#e9eff3" stroke="#13171b" stroke-width="2.2"/>
+
+      <path d="M 434 702 C 440 746, 438 796, 428 840 L 376 850 C 370 806, 372 752, 384 708 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 392 724 C 388 764, 388 804, 394 834" fill="none" stroke="#ffffff" stroke-width="4.5" opacity="0.45"/>
+      <path d="M 392 712 C 382 754, 380 804, 386 846 L 376 850 C 370 806, 372 752, 384 708 Z" fill="#13171b" opacity="0.3"/>
+      <path d="M 432 826 C 414 838, 394 842, 374 836 L 376 858 C 396 866, 416 862, 430 852 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="5"/>
+
+      <path d="M 380 900 C 368 902, 360 916, 364 932 C 368 946, 380 950, 388 942 C 390 928, 388 912, 380 900 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="5"/>
+      <path d="M 434 852 L 374 858 C 370 876, 372 900, 376 922 C 380 944, 394 962, 416 962 C 438 960, 450 938, 448 910 C 446 888, 442 868, 434 852 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 432 884 C 418 876, 400 878, 386 888" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.5"/>
+      <path d="M 428 912 C 412 920, 396 920, 382 912 M 430 932 C 414 940, 398 940, 384 932" fill="none" stroke="#13171b" stroke-width="3.5" opacity="0.8"/>
+    </g>
+
+    <!-- ===================== OMBREIRAS ===================== -->
+    <g id="ombreiras">
+      <!-- ombreira esquerda (maior, em primeiro plano) -->
+      <path d="M 62 446 C 56 398, 86 360, 130 348 C 168 338, 204 350, 220 382 C 226 396, 222 412, 212 424 C 184 408, 142 412, 110 436 C 92 450, 76 454, 62 446 Z" fill="url(#al-brilho)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 92 392 C 112 368, 146 354, 178 356" fill="none" stroke="#ffffff" stroke-width="6" opacity="0.85"/>
+      <path d="M 62 446 C 76 454, 92 450, 110 436 C 142 412, 184 408, 212 424 C 210 448, 202 472, 186 488 C 158 508, 114 510, 86 492 C 74 478, 66 462, 62 446 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 186 488 C 158 508, 114 510, 86 492 C 112 498, 150 496, 176 478 Z" fill="#13171b" opacity="0.3"/>
+      <path d="M 82 440 C 112 420, 150 412, 188 420" fill="none" stroke="#ffffff" stroke-width="4.5" opacity="0.5"/>
+      <path d="M 86 492 C 114 510, 158 508, 186 488 C 182 508, 170 524, 150 532 C 126 540, 102 532, 90 514 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 100 510 C 118 520, 142 521, 160 514" fill="none" stroke="#ffffff" stroke-width="3.5" opacity="0.4"/>
+      <g fill="#e9eff3" stroke="#13171b" stroke-width="2.2">
+        <circle cx="108" cy="470" r="3.4"/>
+        <circle cx="130" cy="480" r="3.4"/>
+        <circle cx="154" cy="482" r="3.4"/>
+        <circle cx="176" cy="474" r="3.4"/>
+      </g>
+
+      <!-- ombreira direita -->
+      <path d="M 466 446 C 472 398, 442 360, 398 348 C 360 338, 324 350, 308 382 C 302 396, 306 412, 316 424 C 344 408, 386 412, 418 436 C 436 450, 452 454, 466 446 Z" fill="url(#al-brilho)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 332 386 C 346 364, 372 352, 398 354" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.6"/>
+      <path d="M 466 446 C 452 454, 436 450, 418 436 C 386 412, 344 408, 316 424 C 318 448, 326 472, 342 488 C 370 508, 414 510, 442 492 C 454 478, 462 462, 466 446 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 342 488 C 370 508, 414 510, 442 492 C 416 498, 378 496, 352 478 Z" fill="#13171b" opacity="0.3"/>
+      <path d="M 340 422 C 368 414, 404 418, 436 436" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.35"/>
+      <path d="M 442 492 C 414 510, 370 508, 342 488 C 346 508, 358 524, 378 532 C 402 540, 426 532, 438 514 Z" fill="url(#al-medio)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 428 510 C 410 520, 386 521, 368 514" fill="none" stroke="#ffffff" stroke-width="3.5" opacity="0.3"/>
+      <g fill="#e9eff3" stroke="#13171b" stroke-width="2.2">
+        <circle cx="420" cy="470" r="3.4"/>
+        <circle cx="398" cy="480" r="3.4"/>
+        <circle cx="374" cy="482" r="3.4"/>
+        <circle cx="352" cy="474" r="3.4"/>
+      </g>
+    </g>
+
+    <!-- ===================== PESCOÇO E GOLILHA ===================== -->
+    <g id="pescoco">
+      <!-- avental de malha (aventail) que sobe por dentro do capacete e desce por dentro da gola -->
+      <path d="M 166 232 L 354 228 L 362 298 C 362 340, 334 372, 292 384 L 236 384 C 194 372, 166 340, 166 298 Z" fill="url(#al-malha)" stroke="#13171b" stroke-width="6"/>
+      <!-- anéis da malha -->
+      <g fill="none" stroke="#9aa7b1" stroke-width="1.6" opacity="0.6">
+        <circle cx="204" cy="318" r="4"/><circle cx="222" cy="326" r="4"/><circle cx="240" cy="332" r="4"/>
+        <circle cx="258" cy="336" r="4"/><circle cx="276" cy="336" r="4"/><circle cx="294" cy="332" r="4"/>
+        <circle cx="312" cy="326" r="4"/><circle cx="330" cy="318" r="4"/>
+        <circle cx="214" cy="342" r="4"/><circle cx="232" cy="350" r="4"/><circle cx="250" cy="355" r="4"/>
+        <circle cx="268" cy="357" r="4"/><circle cx="286" cy="355" r="4"/><circle cx="304" cy="350" r="4"/>
+        <circle cx="322" cy="342" r="4"/>
+        <circle cx="238" cy="370" r="4"/><circle cx="258" cy="375" r="4"/><circle cx="278" cy="375" r="4"/>
+        <circle cx="298" cy="370" r="4"/>
+      </g>
+      <!-- sombra da aba do capacete sobre a malha -->
+      <path d="M 172 292 C 206 308, 254 322, 300 326 C 324 328, 344 322, 358 310 L 358 324 C 342 336, 322 340, 298 338 C 252 334, 204 320, 170 304 Z" fill="#13171b" opacity="0.32"/>
+
+      <!-- golilha (gorget) -->
+      <path d="M 192 342 C 214 352, 240 360, 264 362 C 290 360, 316 352, 340 340 C 348 358, 348 382, 334 398 C 310 412, 286 420, 264 422 C 242 420, 218 412, 196 398 C 182 384, 184 360, 192 342 Z" fill="url(#al-v)" stroke="#13171b" stroke-width="6"/>
+      <path d="M 198 348 C 220 358, 244 364, 264 366 C 288 364, 314 356, 334 346" fill="none" stroke="#ffffff" stroke-width="4.5" opacity="0.75"/>
+      <path d="M 202 394 C 224 407, 246 413, 264 414 C 284 413, 308 407, 330 394" fill="none" stroke="#eef3f6" stroke-width="3" opacity="0.45"/>
+      <g fill="#e9eff3" stroke="#13171b" stroke-width="2.2">
+        <circle cx="212" cy="398" r="3.4"/>
+        <circle cx="236" cy="408" r="3.4"/>
+        <circle cx="264" cy="412" r="3.4"/>
+        <circle cx="292" cy="408" r="3.4"/>
+        <circle cx="316" cy="398" r="3.4"/>
+      </g>
+    </g>
+    <!-- ===================== CAPACETE ===================== -->
+    <g id="capacete">
+      <g clip-path="url(#cl-capacete)">
+        <rect x="140" y="10" width="250" height="330" fill="url(#al-brilho)"/>
+        <!-- lado esquerdo do cone em sombra -->
+        <path d="M 232 20 C 204 86, 182 172, 164 232 C 154 252, 154 274, 170 292 L 236 306 C 212 272, 206 240, 214 204 C 222 150, 228 86, 232 20 Z" fill="url(#al-escuro)"/>
+        <!-- faceta iluminada do cone -->
+        <path d="M 236 44 C 252 62, 278 100, 302 144 C 322 180, 340 210, 350 228 C 322 234, 286 236, 246 232 C 250 190, 248 124, 234 62 Z" fill="url(#al-claro)"/>
+        <!-- quina central do cone -->
+        <path d="M 232 26 C 240 96, 247 172, 248 234" fill="none" stroke="#3d474f" stroke-width="3" opacity="0.45"/>
+        <path d="M 236 30 C 246 98, 254 170, 256 232" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.6"/>
+        <!-- visor -->
+        <path d="M 166 230 C 196 238, 232 234, 262 230 C 300 227, 334 231, 360 236 L 362 258 C 362 278, 364 298, 356 314 C 344 324, 318 327, 290 325 C 250 321, 202 308, 170 292 C 154 274, 154 250, 166 230 Z" fill="url(#al-visor)"/>
+        <!-- sombra da sobrancelha -->
+        <path d="M 168 238 C 198 246, 232 242, 262 238 C 300 235, 334 239, 360 244 L 360 252 C 334 247, 300 243, 262 246 C 230 250, 198 254, 170 246 Z" fill="#13171b" opacity="0.35"/>
+        <!-- brilho na bochecha direita -->
+        <path d="M 286 268 C 310 264, 336 266, 352 274 C 355 284, 354 294, 350 302 C 332 296, 308 292, 280 292 Z" fill="#ffffff" opacity="0.38"/>
+        <!-- fenda dos olhos -->
+        <path d="M 258 236 C 280 237, 306 242, 334 249 L 332 264 C 304 259, 280 254, 257 251 Z" fill="#0c0f12"/>
+        <path d="M 300 247 L 322 252" fill="none" stroke="#9fb6c6" stroke-width="2.4" opacity="0.65"/>
+        <!-- fendas de respiração -->
+        <g fill="#0c0f12">
+          <circle cx="296" cy="279" r="4.4"/><circle cx="312" cy="281" r="4.4"/><circle cx="328" cy="285" r="4.4"/>
+          <circle cx="294" cy="292" r="4.4"/><circle cx="310" cy="295" r="4.4"/><circle cx="326" cy="298" r="4.4"/>
+          <circle cx="298" cy="305" r="4.2"/><circle cx="314" cy="308" r="4.2"/>
+        </g>
+        <!-- sombra da borda inferior do queixo -->
+        <path d="M 180 296 C 212 310, 254 320, 296 323" fill="none" stroke="#13171b" stroke-width="3.5" opacity="0.35"/>
+      </g>
+
+      <!-- contorno do capacete -->
+      <path d="M 232 26 C 258 68, 312 150, 352 224 L 368 242 L 358 256 C 361 276, 362 296, 355 312 C 344 321, 320 325, 292 323 C 252 319, 204 306, 172 290 C 156 272, 156 250, 168 230 C 184 170, 206 88, 232 26 Z" fill="none" stroke="#13171b" stroke-width="7"/>
+      <!-- costura entre o cone e o visor -->
+      <path d="M 168 230 C 196 238, 232 234, 262 230 C 300 227, 334 231, 358 236" fill="none" stroke="#13171b" stroke-width="5.5"/>
+      <path d="M 182 238 C 206 244, 236 240, 262 236 C 298 233, 330 237, 352 241" fill="none" stroke="#ffffff" stroke-width="2.6" opacity="0.65"/>
+      <!-- moldura da fenda dos olhos -->
+      <path d="M 254 232 C 280 234, 306 240, 338 247" fill="none" stroke="#f4f8fa" stroke-width="4" opacity="0.8"/>
+      <path d="M 255 256 C 282 260, 306 264, 334 269" fill="none" stroke="#e9eff3" stroke-width="2.6" opacity="0.5"/>
+      <!-- brilhos das arestas do cone -->
+      <path d="M 240 44 C 262 82, 302 146, 338 212" fill="none" stroke="#ffffff" stroke-width="3.5" opacity="0.75"/>
+      <path d="M 224 48 C 204 104, 186 172, 174 222" fill="none" stroke="#e6edf1" stroke-width="2.6" opacity="0.55"/>
+      <!-- rebites das quinas -->
+      <circle cx="184" cy="248" r="4" fill="#e9eff3" stroke="#13171b" stroke-width="2.4"/>
+      <circle cx="351" cy="250" r="4" fill="#e9eff3" stroke="#13171b" stroke-width="2.4"/>
+    </g>
+  </g>
+</svg>

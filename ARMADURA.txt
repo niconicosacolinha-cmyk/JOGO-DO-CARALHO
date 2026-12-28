@@ -1,0 +1,491 @@
+ESPECIFICAÇÃO TÉCNICA — MECÂNICA !COMBINAÇÃO E CARTA ARMADURA
+
+OBJETIVO
+
+Implementar uma mecânica genérica chamada !combinação, que permita que determinadas cartas formem pares com outras cartas específicas, mesmo quando suas identidades forem diferentes.
+
+A primeira carta a utilizar esse sistema será a ARMADURA, desbloqueada no nível 40.
+
+A implementação deverá ser integrada à arquitetura existente do jogo, sem comprometer o funcionamento das cartas, dos efeitos, da progressão, da substituição ou da contagem de recursos.
+
+IMPORTANTE: não implemente uma solução exclusiva para Armadura + Guerra. O objetivo é criar um sistema reutilizável para futuras cartas.
+
+PARTE 1 — AUDITORIA ANTES DA IMPLEMENTAÇÃO
+
+Antes de modificar qualquer arquivo:
+
+Leia o JavaScript completo.
+
+Identifique a função responsável por virar as cartas.
+
+Identifique onde o jogo verifica se duas cartas formam um par.
+
+Identifique onde os acertos são contabilizados.
+
+Identifique onde o discernimento é atualizado.
+
+Identifique como funciona atualmente a mecânica !substituição.
+
+Identifique como são adicionadas cartas ao tabuleiro.
+
+Identifique como os símbolos são armazenados nos elementos HTML.
+
+Identifique como funciona o desbloqueio da Fogueira e da Bruxa.
+
+Identifique como o estado do jogador é salvo no LocalStorage.
+
+Não presuma que os nomes das funções ou variáveis sejam os mesmos deste documento.
+
+Não comece a programar antes de compreender o fluxo completo de uma jogada.
+
+PARTE 2 — ARQUITETURA DA MECÂNICA !COMBINAÇÃO
+
+2.1. Conceito
+
+A mecânica !combinação permite cadastrar pares de cartas diferentes que devem ser considerados combinações válidas.
+
+O sistema precisa distinguir três situações:
+
+Par de cartas iguais.
+
+Par de cartas diferentes, mas com combinação autorizada.
+
+Par de cartas diferentes sem combinação autorizada.
+
+O sistema não pode aceitar automaticamente quaisquer duas cartas diferentes.
+
+Somente combinações explicitamente cadastradas serão válidas.
+
+2.2. Estrutura genérica
+
+Crie uma estrutura de dados centralizada para registrar as combinações permitidas e suas respectivas recompensas.
+
+A estrutura deve ser independente da função que verifica os pares.
+
+Uma possibilidade conceitual:
+
+const combinacoesCartas = [
+    {
+        cartas: ["armadura", "guerra"],
+        recompensa: {
+            discernimento: 2
+        }
+    }
+];
+
+Esse exemplo representa a combinação mista entre Armadura e Guerra.
+
+O sistema deve tratar a ordem das cartas como irrelevante.
+
+Portanto:
+
+["armadura", "guerra"]
+
+e
+
+["guerra", "armadura"]
+
+representam a mesma combinação.
+
+Não cadastre duas regras separadas para essas duas ordens.
+
+A comparação deve ser feita de maneira independente da posição das cartas.
+
+2.3. Identificação das cartas
+
+Utilize os identificadores internos reais das cartas.
+
+Não utilize nomes de arquivos, textos visíveis na interface ou caminhos de imagens como mecanismo principal de comparação.
+
+Por exemplo:
+
+armadura
+
+guerra
+
+Se o projeto já possui um sistema de identificação de símbolos, aproveite-o.
+
+Não crie uma segunda estrutura de identificação desnecessária.
+
+2.4. Reutilização futura
+
+O sistema deve permitir adicionar novas combinações simplesmente cadastrando novas regras.
+
+Exemplo conceitual de expansão futura:
+
+const combinacoesCartas = [
+    {
+        cartas: ["armadura", "guerra"],
+        recompensa: { discernimento: 2 }
+    },
+
+    // Futuras combinações podem ser cadastradas aqui.
+];
+
+Não é necessário implementar combinações futuras agora.
+
+Apenas deixe a arquitetura preparada para recebê-las.
+
+PARTE 3 — REGRAS EXATAS DAS COMBINAÇÕES
+
+As seguintes combinações devem funcionar:
+
+Carta 1
+
+Carta 2
+
+Resultado
+
+Armadura
+
+Armadura
+
+Par válido: +1 discernimento
+
+Guerra
+
+Guerra
+
+Par válido: +1 discernimento
+
+Armadura
+
+Guerra
+
+Par válido: +2 discernimentos
+
+Guerra
+
+Armadura
+
+Par válido: +2 discernimentos
+
+3.1. Pares iguais
+
+Os pares iguais devem continuar utilizando o funcionamento normal do jogo.
+
+Armadura + Armadura concede +1 discernimento.
+
+Guerra + Guerra concede +1 discernimento.
+
+Não altere a recompensa normal de outras cartas.
+
+3.2. Pares diferentes
+
+Quando Armadura e Guerra forem selecionadas, o sistema deverá reconhecer que existe uma combinação autorizada.
+
+O par será considerado válido.
+
+A recompensa será +2 discernimentos.
+
+A recompensa deve ser aplicada exatamente uma vez.
+
+3.3. Pares não autorizados
+
+Se duas cartas diferentes forem selecionadas e não existir uma combinação cadastrada para elas, o comportamento deverá continuar sendo o comportamento normal de erro do jogo.
+
+Não conceder discernimento.
+
+Não marcar as cartas como encontradas.
+
+Não permitir que qualquer par diferente seja aceito por engano.
+
+PARTE 4 — INTEGRAÇÃO COM O SISTEMA ATUAL DE ACERTOS
+
+Esta é uma das partes mais delicadas.
+
+Não crie um segundo sistema independente de verificação de pares.
+
+A mecânica !combinação deve ser integrada ao fluxo de comparação que já existe.
+
+O funcionamento desejado:
+
+O jogador vira a primeira carta.
+
+O jogador vira a segunda carta.
+
+O jogo identifica os símbolos das duas cartas.
+
+O sistema verifica se são iguais.
+
+Se forem diferentes, consulta o cadastro de combinações autorizadas.
+
+Se a combinação existir, considera o par válido.
+
+Se não existir, considera a jogada um erro.
+
+Se o par for válido, aplica a recompensa correspondente.
+
+Atualiza os estados visuais das cartas.
+
+Continua o fluxo normal do jogo.
+
+A verificação deve acontecer antes de executar o tratamento de erro.
+
+IMPORTANTE:
+
+A implementação não pode permitir que uma combinação válida seja contabilizada como erro antes de ser reconhecida.
+
+Também não pode executar simultaneamente o tratamento de acerto normal e o tratamento especial de combinação.
+
+Cada jogada deve passar por um único caminho de resolução.
+
+PARTE 5 — CONTABILIZAÇÃO DO DISCERNIMENTO
+
+A recompensa deve ser centralizada.
+
+Não quero que o discernimento seja atualizado em vários lugares diferentes para o mesmo acerto.
+
+O sistema deve determinar qual é a recompensa do par e aplicar o valor uma única vez.
+
+Regras:
+
+Armadura + Armadura: +1.
+
+Guerra + Guerra: +1.
+
+Armadura + Guerra: +2.
+
+Guerra + Armadura: +2.
+
+Se o projeto já possui uma função central para atualizar o discernimento, reutilize-a.
+
+Não altere a fórmula geral de progressão do jogador.
+
+Não aplique o bônus de +2 além do +1 normal.
+
+A recompensa total da combinação mista é +2, e não +3.
+
+Verifique também se a recompensa de discernimento atualiza corretamente o nível, a interface e o salvamento.
+
+PARTE 6 — CRIAÇÃO DA CARTA ARMADURA
+
+Depois de implementar e verificar o sistema genérico de combinações, adicione a carta Armadura.
+
+6.1. Identidade da carta
+
+Identificador interno esperado: armadura.
+
+Nome visível: Armadura.
+
+Imagem: utilizar o arquivo de imagem da Armadura quando disponível.
+
+Antes de criar referências, verifique se a imagem já existe na pasta imagens/.
+
+Se não existir, informe isso antes de inventar um caminho ou utilizar uma imagem provisória.
+
+6.2. Desbloqueio
+
+A Armadura será desbloqueada ao atingir o nível 40.
+
+O desbloqueio deverá ser persistente, respeitando a estrutura atual de salvamento.
+
+Se o jogador já tiver desbloqueado a Armadura, ela não deverá ser desbloqueada repetidamente ao reiniciar ou recarregar a página.
+
+Verifique como os desbloqueios da Fogueira e da Bruxa foram implementados e siga a arquitetura existente quando apropriado.
+
+6.3. Entrada no tabuleiro
+
+A Armadura entra no jogo por meio da mecânica !substituição.
+
+O fluxo desejado:
+
+O jogador alcança o nível 40.
+
+O jogo reconhece o desbloqueio da Armadura.
+
+Aparece a notificação visual de desbloqueio.
+
+O jogador é apresentado às cartas disponíveis para substituição.
+
+O jogador escolhe uma carta diretamente no tabuleiro.
+
+O par correspondente é removido/substituído conforme a lógica já utilizada pelo sistema de substituição.
+
+Um par de Armaduras entra no tabuleiro.
+
+O jogo atualiza a quantidade de cartas e o estado interno do tabuleiro.
+
+O jogo volta ao funcionamento normal.
+
+A escolha deve acontecer clicando na própria carta, não em botões de texto com nomes das cartas.
+
+IMPORTANTE:
+
+Não implemente um segundo sistema de substituição se já existe um sistema genérico funcionando.
+
+Reutilize a estrutura existente, adaptando-a para a Armadura.
+
+Não confunda a substituição da Armadura com a Extinção.
+
+A Extinção é um efeito independente e não deve ser removida, desativada ou alterada por esta implementação.
+
+6.4. Persistência do desbloqueio
+
+Verifique o sistema atual de LocalStorage.
+
+A Armadura deve possuir um estado persistente de desbloqueio, seguindo a convenção de nomenclatura existente.
+
+O estado não pode ser perdido ao atualizar a página.
+
+Também é necessário evitar que o par da Armadura seja adicionado repetidamente a cada carregamento.
+
+Respeite o funcionamento atual do jogo para persistir a substituição e o estado do tabuleiro.
+
+Não faça uma mudança que possa duplicar cartas ou apagar o progresso do jogador.
+
+PARTE 7 — TESTES OBRIGATÓRIOS
+
+Depois da implementação, execute verificações para todos os cenários abaixo.
+
+Teste 1 — Armadura + Armadura
+
+Resultado esperado:
+
+Reconhecer par válido.
+
+Marcar as duas cartas como encontradas.
+
+Conceder +1 discernimento.
+
+Não contabilizar erro.
+
+Teste 2 — Guerra + Guerra
+
+Resultado esperado:
+
+Continuar funcionando normalmente.
+
+Conceder +1 discernimento.
+
+Não contabilizar erro.
+
+Teste 3 — Armadura + Guerra
+
+Resultado esperado:
+
+Reconhecer combinação especial.
+
+Marcar as duas cartas como encontradas.
+
+Conceder exatamente +2 discernimentos.
+
+Não contabilizar erro.
+
+Teste 4 — Guerra + Armadura
+
+Resultado esperado:
+
+Produzir exatamente o mesmo resultado do teste anterior.
+
+Conceder exatamente +2 discernimentos.
+
+Teste 5 — Armadura + outra carta sem combinação cadastrada
+
+Resultado esperado:
+
+Ser considerado erro.
+
+Não conceder discernimento.
+
+Não marcar as cartas como encontradas.
+
+Teste 6 — Outras cartas
+
+Resultado esperado:
+
+Continuar funcionando como antes.
+
+Não receber novas combinações involuntariamente.
+
+Preservar as recompensas e penalidades existentes.
+
+Teste 7 — Desbloqueio no nível 40
+
+Resultado esperado:
+
+Desbloquear a Armadura na condição correta.
+
+Exibir a notificação.
+
+Permitir escolher a carta a substituir.
+
+Inserir exatamente um par de Armaduras.
+
+Não duplicar o desbloqueio ao recarregar a página.
+
+Teste 8 — Integração com outras mecânicas
+
+Verificar:
+
+Contagem de erros.
+
+Terceira carta.
+
+Combo.
+
+Vida.
+
+Extinção.
+
+Discernimento.
+
+Progressão.
+
+LocalStorage.
+
+Atualização visual das cartas.
+
+Não considerar a mecânica concluída se os testes básicos funcionarem, mas alguma funcionalidade existente tiver sido quebrada.
+
+PARTE 8 — RESTRIÇÕES DE IMPLEMENTAÇÃO
+
+Não reescrever o jogo inteiro.
+
+Não criar um sistema exclusivo para Armadura + Guerra.
+
+Não alterar o funcionamento das cartas que não participam das combinações.
+
+Não mudar a fórmula geral de progressão.
+
+Não conceder recompensas duplicadas.
+
+Não criar combinações não autorizadas.
+
+Não remover efeitos existentes.
+
+Não alterar a identidade visual.
+
+Não substituir imagens ou sons existentes.
+
+Não limpar o LocalStorage para facilitar testes sem autorização.
+
+Não declarar que a implementação está concluída sem verificar os resultados.
+
+Se encontrar uma incompatibilidade entre a especificação e o código atual, interrompa a alteração daquela parte e explique o problema.
+
+PARTE 9 — RELATÓRIO FINAL
+
+Ao terminar, informe:
+
+Quais arquivos foram modificados.
+
+Quais funções existentes foram aproveitadas.
+
+Como foi estruturado o sistema genérico !combinação.
+
+Como novas combinações poderão ser cadastradas futuramente.
+
+Como a Armadura foi integrada ao desbloqueio e à substituição.
+
+Quais testes foram executados.
+
+Quais testes ainda dependem de interação manual no navegador.
+
+Se existem problemas ou limitações pendentes.
+
+Não informe que tudo está funcionando se apenas verificou a sintaxe.
+
+O objetivo é uma implementação integrada, reutilizável e estável.
+
+PRIORIDADE ABSOLUTA: criar primeiro uma mecânica genérica e confiável. A Armadura é apenas a primeira carta a utilizá-la.

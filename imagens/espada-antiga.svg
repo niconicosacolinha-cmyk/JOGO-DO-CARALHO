@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 240" width="120" height="240" role="img" aria-label="Espada antiga completa">
+  <defs>
+    <linearGradient id="lamina" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4c3b27"/>
+      <stop offset="0.15" stop-color="#8c7550"/>
+      <stop offset="0.38" stop-color="#e1d0a8"/>
+      <stop offset="0.55" stop-color="#b89f74"/>
+      <stop offset="0.78" stop-color="#87704c"/>
+      <stop offset="1" stop-color="#483724"/>
+    </linearGradient>
+    <linearGradient id="guarda" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6d2a9"/>
+      <stop offset="0.42" stop-color="#a88d5f"/>
+      <stop offset="0.78" stop-color="#6c5435"/>
+      <stop offset="1" stop-color="#3d2d1b"/>
+    </linearGradient>
+    <linearGradient id="cabo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#352112"/>
+      <stop offset="0.35" stop-color="#7a5430"/>
+      <stop offset="0.62" stop-color="#5a3a20"/>
+      <stop offset="1" stop-color="#2b1a0e"/>
+    </linearGradient>
+    <linearGradient id="ouro" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fce9aa"/>
+      <stop offset="0.5" stop-color="#d49e44"/>
+      <stop offset="1" stop-color="#7c541f"/>
+    </linearGradient>
+
+    <!-- escrita ilegível gravada no ferro (riscos e garatujas, sem letras legíveis) -->
+    <g id="inscricoes-espada" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M54.8 114.4 l1.3 -2.2 l1 2.4 l1.4 -1.8 M60.2 112.6 l1.8 0.3 l-0.7 2 l1.8 -0.2 M64 114.7 q0.7 -2.5 1.6 -0.8 q0.5 1.7 1.3 0.2"/>
+      <path d="M54.8 121.4 q0.7 -2.3 1.6 -0.7 q0.4 1.7 1.1 0.3 M58.8 119.2 l0.4 2.4 m-0.9 -1.3 l1.9 0.2 M62 121.5 l1.2 -2.2 l0.8 2.3 l1.4 -1.7"/>
+      <path d="M54.8 128.2 l1.4 -2 l0.8 2.2 M58.2 126.3 l1.8 0.2 l-0.6 2 M61 128.4 l1.4 -2.2 l0.8 2.1 M64.2 126.4 l1.3 0.2 l-0.4 1.9 l1.1 0.3"/>
+      <path d="M54.8 135.6 q0.8 -2.4 1.6 -0.7 q0.4 1.7 1.1 0.2 M58.6 133.3 l1.8 0.2 l-0.7 2.1 l1.7 -0.2 M62.4 135.4 l1.2 -2.1 l0.8 2.2 l1.3 -1.6"/>
+      <path d="M54.8 143.3 l1.4 -2.1 l0.9 2.3 l1.3 -1.8 M59.2 141.3 l0.4 2.2 m-0.9 -1.2 l1.8 0.2 M62.6 143.4 q0.6 -2.2 1.5 -0.7 q0.4 1.6 1.1 0.2"/>
+      <path d="M54.8 150.2 l1.3 -2.2 l0.9 2.3 l1.3 -1.8 M59 148.3 l1.8 0.2 l-0.7 2.1 l1.7 -0.2 M63 150.4 l1.1 -2 l0.8 2.1 l1.2 -1.5"/>
+      <path d="M54.8 157.5 q0.8 -2.4 1.7 -0.7 q0.4 1.7 1.1 0.2 M58.9 155.2 l0.4 2.3 m-0.9 -1.3 l1.9 0.2 M62.2 157.4 l1.3 -2.1 l0.8 2.2 l1.3 -1.6"/>
+      <path d="M54.8 164.4 l1.3 -2 l0.9 2.2 M58.3 162.5 l1.8 0.2 l-0.6 2 l1.6 -0.2 M62.2 164.6 q0.7 -2.3 1.5 -0.7 q0.4 1.7 1.2 0.2"/>
+      <path d="M55 171.8 l1.2 -2 l0.8 2.2 l1.3 -1.7 M58.9 169.8 l1.7 0.2 l-0.6 2 M62.4 171.8 l1.2 -2 l0.8 2.1 l1.2 -1.5"/>
+      <path d="M55.2 179 q0.7 -2.2 1.5 -0.7 q0.4 1.6 1.1 0.2 M59.1 177.2 l0.4 2.2 m-0.9 -1.2 l1.8 0.2 M62.4 179.2 l1.1 -1.9 l0.7 2 l1.2 -1.4"/>
+      <path d="M55.6 186 l1.2 -2 l0.8 2.1 l1.2 -1.6 M59.2 184.2 l1.6 0.2 l-0.6 1.9 M62.2 185.8 l1.1 -1.8 l0.7 1.9 l1.1 -1.3"/>
+      <path d="M56.4 192 l1.1 -1.8 l0.7 1.9 M59.6 190.4 l1.4 0.2 l-0.5 1.7 M62.2 191.8 l1 -1.7 l0.7 1.8 l1 -1.3"/>
+    </g>
+  </defs>
+
+  <!-- lâmina completa, fora do chão -->
+  <path d="M47.5 100 L72.5 100 L71.6 128 L69.8 129.6 L71.8 133 L71.2 164 L69.4 165.5 L71.4 169.5 L67.8 212 L60 233 L52.2 212 L48.8 176 L50.8 174.5 L49 170.5 L48.6 140 L50.4 138.5 L48.6 135 L48.4 124 L50 122.5 L48.4 119 Z" fill="url(#lamina)" stroke="#241810" stroke-width="2.2" stroke-linejoin="round"/>
+  <!-- canal central (fuler) -->
+  <path d="M54 104 L66 104 L64.6 200 L60 221 L55.4 200 Z" fill="#6c573a" opacity="0.5"/>
+  <!-- fios, reflexos e relevo -->
+  <path d="M50.3 104 L51.2 208" fill="none" stroke="#f6e8c4" stroke-width="1.1" stroke-linecap="round" opacity="0.5"/>
+  <path d="M69.8 104 L67.2 208" fill="none" stroke="#2f2215" stroke-width="1.2" stroke-linecap="round" opacity="0.45"/>
+  <path d="M56.5 105 L57 198" fill="none" stroke="#f3e5c2" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+  <path d="M63.5 105 L63 198" fill="none" stroke="#2f2215" stroke-width="0.9" stroke-linecap="round" opacity="0.45"/>
+  <path d="M60 106 L60 214" fill="none" stroke="#ead9b4" stroke-width="0.8" stroke-linecap="round" opacity="0.25"/>
+  <!-- inscrições ilegíveis gravadas no ferro -->
+  <use href="#inscricoes-espada" transform="translate(0.5 0.6)" stroke="#f3e5c2" stroke-width="0.9" opacity="0.3"/>
+  <use href="#inscricoes-espada" stroke="#1f140c" stroke-width="1.15" opacity="0.92"/>
+  <!-- ferrugem, lascas e marcas antigas -->
+  <g fill="#8f4e28" opacity="0.78">
+    <path d="M49.4 142 q2.6 1.8 1.2 5 q-1.2 2.8 0 6 q2.6 -2 2.8 -6.2 q0.2 -3.6 -4 -4.8Z"/>
+    <path d="M70.3 156 q-2.2 2.4 -0.8 5.6 q1.4 2.4 0.6 5.4 q-2.6 -2 -2.6 -5.8 q0 -3.2 2.8 -5.2Z"/>
+    <path d="M67.1 196 q2 2.6 1 5.4 q-2.2 -0.6 -2.8 -2.8 q-0.4 -1.8 1.8 -2.6Z"/>
+  </g>
+  <path d="M51.3 158 l2.6 2.6 l-1.4 4.6" fill="none" stroke="#2c1e12" stroke-width="1" stroke-linecap="round" opacity="0.7"/>
+  <g fill="#5a341b" opacity="0.8">
+    <circle cx="50.6" cy="118" r="1"/>
+    <circle cx="69" cy="131" r="1.1"/>
+    <circle cx="50" cy="166" r="0.9"/>
+    <circle cx="68.2" cy="177" r="1"/>
+    <circle cx="61" cy="207" r="1"/>
+    <circle cx="56.5" cy="149" r="0.8"/>
+    <circle cx="67.8" cy="121" r="0.8"/>
+    <circle cx="56" cy="203" r="0.8"/>
+    <circle cx="65" cy="190" r="0.8"/>
+  </g>
+
+  <!-- guarda curvada e gasta -->
+  <path d="M18 100 Q16 92 26 90 L50 94 Q56 88 60 88 Q64 88 70 94 L94 90 Q104 92 102 100 Q101 108 92 106 L70 101 L64 105 L56 105 L50 101 L28 106 Q19 108 18 100 Z" fill="url(#guarda)" stroke="#21160e" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M26 94.5 L48 97.5 M72 97.5 L94 94.5" fill="none" stroke="#f6e8c4" stroke-width="1.3" stroke-linecap="round" opacity="0.55"/>
+  <circle cx="36" cy="97.5" r="1.8" fill="#ecd9b0" stroke="#2a1e12" stroke-width="0.7"/>
+  <circle cx="84" cy="97.5" r="1.8" fill="#ecd9b0" stroke="#2a1e12" stroke-width="0.7"/>
+  <circle cx="60" cy="97" r="4.5" fill="#2b2015" stroke="#c9a86a" stroke-width="1.3"/>
+  <circle cx="60" cy="97" r="1.4" fill="#e2c27a"/>
+
+  <!-- cabo de couro envelhecido -->
+  <path d="M51.5 48 Q60 44 68.5 48 L70 86 Q60 90 50 86 Z" fill="url(#cabo)" stroke="#21160e" stroke-width="2.2" stroke-linejoin="round"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M51.3 56 Q60 60.5 68.8 56.8 M51 63 Q60 67.5 69.2 64 M50.8 70 Q60 74.5 69.4 71 M50.5 77 Q60 81.5 69.6 78 M50.3 83.5 Q60 87.5 69.8 84.3" stroke="#24170d" stroke-width="1.9" opacity="0.85"/>
+    <path d="M51.4 54.2 Q60 58.7 68.8 55 M51.2 61.2 Q60 65.7 69.1 62.2 M50.9 68.2 Q60 72.7 69.3 69.2 M50.7 75.2 Q60 79.7 69.5 76.2 M50.5 81.7 Q60 85.7 69.7 82.5" stroke="#9a7044" stroke-width="0.8" opacity="0.5"/>
+  </g>
+
+  <!-- virola metálica junto à guarda -->
+  <path d="M49.5 84 Q60 88 70.5 84 L70.8 91 Q60 95 49.2 91 Z" fill="url(#guarda)" stroke="#21160e" stroke-width="1.9" stroke-linejoin="round"/>
+  <path d="M50.5 86.6 Q60 90.4 69.5 86.6" fill="none" stroke="#f3e5c2" stroke-width="0.9" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- gargantilha e pomo com o símbolo do triângulo -->
+  <path d="M50.5 44 Q60 41 69.5 44 L69.5 50 Q60 53.5 50.5 50 Z" fill="url(#guarda)" stroke="#21160e" stroke-width="1.9" stroke-linejoin="round"/>
+  <circle cx="60" cy="31" r="17" fill="url(#guarda)" stroke="#21160e" stroke-width="2.3"/>
+  <circle cx="60" cy="12.5" r="4" fill="url(#guarda)" stroke="#21160e" stroke-width="1.9"/>
+  <circle cx="60" cy="31" r="13" fill="#2a1e14" stroke="#caa96b" stroke-width="1.4"/>
+  <path d="M60 21 L70.2 38.8 L49.8 38.8 Z" fill="url(#ouro)" stroke="#ffe9ad" stroke-width="0.9" stroke-linejoin="round"/>
+  <path d="M60 27.2 L65.4 37 L54.6 37 Z" fill="none" stroke="#4a3115" stroke-width="1.1" stroke-linejoin="round"/>
+  <circle cx="60" cy="34.2" r="1.1" fill="#4a3115"/>
+</svg>

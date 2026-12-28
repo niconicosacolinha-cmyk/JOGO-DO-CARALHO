@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eles Estão de Olho em Você</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<button id="visao" title="Usar Visão">
+    <img src="imagens/visao_1.png">
+</button>
+<p id="dica-lampada" role="status" aria-live="polite" title="Usar a lâmpada" hidden>Use a lâmpada para ver novamente as cartas viradas</p>
+
+<button id="botao-inventario" title="Abrir inventário" aria-label="Abrir inventário">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M11 10V7a5 5 0 0 1 10 0v3M8 10h16l3 17c.2 1-1 2-2 2H7c-1 0-2.2-1-2-2l3-17Zm0 7c5 3 11 3 16 0M14 18h4v4h-4z"/></svg>
+</button>
+<div id="painel-inventario" role="dialog" aria-modal="true" aria-labelledby="titulo-inventario" hidden>
+    <h2 id="titulo-inventario">Bolsa</h2>
+    <p id="instrucao-inventario"></p>
+    <div id="cartas-inventario"></div>
+    <div id="colecao-inventario" hidden>
+        <span id="contador-colecao">0/7</span>
+        <div id="lista-colecao"></div>
+    </div>
+    <button id="abrir-colecao" type="button">Coleção</button>
+    <button id="voltar-inventario" type="button" hidden>Voltar</button>
+    <button id="fechar-inventario" type="button">Fechar</button>
+</div>
+
+
+
+<div id="notificacao-nivel" style="display: none;">
+    <div id="notificacao-conteudo">
+        <img id="moldura-nivel" src="" alt="Notificação">
+
+        <img id="carta-desbloqueada" src="" alt="Carta desbloqueada">
+
+        <p id="efeito-desbloqueio"></p>
+
+        <button id="fechar-notificacao">CONTINUAR</button>
+    </div>
+</div>
+
+
+
+<body>
+    <section id="menu-principal" class="menu-principal" aria-label="Menu principal" hidden>
+        <div class="menu-conteudo">
+            <header class="menu-cabecalho">
+                <div class="menu-emblema" aria-hidden="true">
+                    <img src="imagens/olho.png" alt="">
+                </div>
+                <p class="menu-sobretitulo">Um jogo de memória e discernimento</p>
+                <h1 class="menu-titulo">Eles Estão de Olho em Você</h1>
+                <p class="menu-subtitulo">Escolha seu caminho. O que foi visto não pode ser desvisto.</p>
+            </header>
+
+            <div id="menu-opcoes" class="menu-opcoes">
+                <button id="menu-novo-jogo" class="menu-botao" type="button">Novo jogo</button>
+                <button id="menu-carregar" class="menu-botao" type="button">Carregar</button>
+                <button id="menu-desafios" class="menu-botao" type="button">Desafios</button>
+            </div>
+            <p id="menu-aviso" class="menu-aviso" aria-live="polite" hidden></p>
+
+            <div id="menu-painel" class="menu-painel" hidden>
+                <div class="menu-painel-topo">
+                    <h2 id="menu-painel-titulo"></h2>
+                    <button id="menu-painel-voltar" class="menu-voltar" type="button">Voltar</button>
+                </div>
+                <p id="menu-painel-descricao"></p>
+                <div id="menu-slots" class="menu-slots"></div>
+                <div id="menu-secao-desafios" class="menu-desafios" hidden>
+                    <div id="menu-lista-desafios" class="menu-lista-desafios"></div>
+                    <p id="menu-desafios-resumo" class="menu-desafios-resumo"></p>
+                </div>
+                <p id="menu-mensagem" class="menu-mensagem" aria-live="polite"></p>
+            </div>
+
+            <footer class="menu-rodape">
+                <span>Seu progresso fica salvo neste navegador.</span>
+            </footer>
+        </div>
+    </section>
+
+    <dialog id="menu-confirmar-overwrite" class="menu-dialogo" aria-labelledby="menu-confirmar-titulo">
+        <h2 id="menu-confirmar-titulo">Substituir save?</h2>
+        <p id="menu-confirmar-texto"></p>
+        <div class="menu-dialogo-acoes">
+            <button id="menu-confirmar-cancelar" type="button">Cancelar</button>
+            <button id="menu-confirmar-ok" type="button">Substituir e iniciar</button>
+        </div>
+    </dialog>
+
+    <div id="perfect-overlay" class="perfect-overlay" aria-live="assertive" hidden>
+        <div class="perfect-selo">
+            <h2 id="perfect-titulo">PERFECT</h2>
+            <p id="perfect-subtitulo"></p>
+            <ul id="perfect-recompensas"></ul>
+        </div>
+    </div>
+
+    <div id="barra-nivel">
+    <div id="progresso"></div>
+    <img src="imagens/barra.png">
+</div>
+
+    <div id="contador">
+    <img src="imagens/olho.png">
+    <span>0</span>
+
+<img src="imagens/moeda.png">
+<span id="valor-moedas">0</span>
+
+    <img src="imagens/tentativa.png">
+    <span id="erros">0</span>
+</div>
+
+<div id="painel-combo" style="display: none;">
+    <img src="imagens/olho.png">
+    <span id="valor-combo">2x</span>
+</div>
+
+
+<div id="painel-vidas">
+    <img class="caveira" src="imagens/tentativa.png">
+    <img class="caveira" src="imagens/tentativa.png">
+    <img class="caveira" src="imagens/tentativa.png">
+    <img class="caveira" id="quarta-caveira" src="imagens/tentativa.png">
+</div>
+
+    <button id="reiniciar">+ Uma Dose</button>
+
+    <h1></h1>
+    <div id="escolha-fogueira" style="display: none;">
+    <h2>A Fogueira despertou</h2>
+    <p>Escolha uma carta para sacrificar:</p>
+    <div id="opcoes-fogueira"></div>
+</div>
+<div id="escolha-armadura" style="display: none;">
+    <h2>A Armadura despertou</h2>
+    <p>Escolha uma carta para substituir:</p><div id="opcoes-armadura"></div>
+</div>
+    <div id="painel-missao">
+    <h3>OBJETIVO</h3>
+    <p id="texto-missao">Aguardando uma missão...</p>
+</div>
+
+
+<button id="botao-carta-c" style="display: none;">
+    ARRISCAR TERCEIRA CARTA
+</button>
+
+<button id="botao-aceitar-erro" style="display: none;">
+    ACEITAR O ERRO
+</button>
+
+
+    <div id="game-board" class="tabuleiro-aguardando">
+        <div class="card">CU</div>
+         <div class="card">CU</div>
+          <div class="card">CU</div>
+           <div class="card">CU</div>
+            <div class="card">CU</div>
+             <div class="card">CU</div>
+              <div class="card">CU</div>
+               <div class="card">CU</div>
+                <div class="card">CU</div>
+                 <div class="card">CU</div>
+                  <div class="card">CU</div>
+                   <div class="card">CU</div>
+
+</div>
+
+<div id="orbe-nivel">
+    <img src="imagens/orbe1.png" alt="">
+    <span class="nivel-no-orbe"><span id="valor-nivel">0</span></span>
+</div>
+<div id="final-vitoria" style="display: none;">
+    <div id="mensagem-vitoria">
+        <h1>A BRUXA FOI QUEIMADA</h1>
+        <p>O ciclo chegou ao fim.</p>
+        <button id="continuar-vitoria">CONTINUAR</button>
+    </div>
+</div>
+<section id="mapa-teia" role="dialog" aria-modal="true" aria-labelledby="titulo-teia" hidden>
+    <div class="folha-mapa-sombra">
+    <div class="folha-mapa">
+        <div class="textura-asset-mapa" aria-hidden="true"></div>
+        <div class="borda-cenario-base" aria-hidden="true"></div>
+        <div class="borda-cenario-lateral borda-cenario-esquerda" aria-hidden="true"></div>
+        <div class="borda-cenario-lateral borda-cenario-direita" aria-hidden="true"></div>
+        <header>
+            <h2 id="titulo-teia">Folha das memórias</h2>
+            <span id="nivel-teia">Nível 0</span>
+        </header>
+        <div class="folha-papel">
+            <svg id="desenho-teia" viewBox="0 0 900 780" preserveAspectRatio="xMidYMid meet" aria-label="Mapa de memórias"></svg>
+        </div>
+        <p id="mensagem-teia" aria-live="polite"></p>
+        <button id="continuar-teia" type="button" hidden>Próxima partida</button>
+        <button id="fechar-djavu" type="button" hidden>Voltar ao jogo</button>
+    </div>
+    <button id="botao-loja" type="button" title="Loja">LOJA</button>
+    <button id="botao-criacao" type="button" title="Máquina de criação" aria-label="Abrir máquina de criação">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M10 4h12l5 7-11 17L5 11Zm-5 7h22M10 4l3 7 3 17 3-17 3-7M13 11h6"/></svg>
+    </button>
+    <div id="painel-loja">
+        <h2>LOJA</h2>
+
+        <div class="item-loja" id="comprar-visao">
+            <img src="imagens/visao_2.png" class="imagem-item-loja">
+            <h3>Segundo Olho</h3>
+            <p>10 moedas</p>
+            <button id="botao-comprar-visao" data-item="segundoOlho">Comprar</button>
+        </div>
+        <div class="item-loja" id="comprar-vida">
+            <img src="imagens/tentativa.png" class="imagem-item-loja">
+            <h3>Vida Extra</h3>
+            <p>5 moedas</p>
+            <button id="botao-comprar-vida" data-item="vidaExtra">Comprar</button>
+        </div>
+        <div class="item-loja">
+            <svg class="icone-djavu" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="12"/><path d="M16 7v9l6 4M16 4v3m0 18v3M4 16h3m18 0h3"/></svg>
+            <h3>Djavu</h3>
+            <p>5 moedas</p>
+            <button data-item="djavu">Comprar</button>
+        </div>
+        <div class="item-loja">
+            <svg class="icone-guilhotina" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 4h20v3H6ZM15 7h2v13h-2ZM8 20h16v3H8ZM6 27h20v2H6ZM11 10h10l-2 8h-6Z"/></svg>
+            <h3>Guilhotina</h3>
+            <p>15 moedas</p>
+            <button data-item="guilhotina">Comprar</button>
+        </div>
+        <button id="fechar-loja">Fechar</button>
+    </div>
+    <div id="painel-criacao" role="dialog" aria-modal="true" aria-labelledby="titulo-criacao" hidden>
+        <h2 id="titulo-criacao">Máquina de criação</h2>
+        <p>Use 6 cristais da cor correspondente para criar uma carta.</p>
+        <div id="receitas-criacao"></div>
+        <p id="mensagem-criacao" aria-live="polite"></p>
+        <button id="fechar-criacao" type="button">Fechar</button>
+    </div>
+    </div>
+</section>
+<div id="painel-anjo" role="dialog" aria-modal="true" aria-labelledby="titulo-anjo" hidden>
+    <h2 id="titulo-anjo">Anjo</h2>
+    <p id="instrucao-anjo">Escolha um item do seu inventário para guardar em um slot. Ele não sai do seu inventário: quando suas vidas acabarem, ele volta com você na próxima run.</p>
+    <p id="anjo-slots-info"></p>
+    <div id="anjo-slots" aria-label="Slots de save"></div>
+    <p id="anjo-mensagem" aria-live="polite"></p>
+    <h3>Seus itens</h3>
+    <div id="anjo-itens"></div>
+    <button id="fechar-anjo" type="button">Fechar</button>
+</div>
+<script src="menu.js"></script>
+<script src="scripts.js"></script>
+</body>
+</html>
